@@ -1,5 +1,7 @@
 # World-Space Covert Cueing — Standalone Demo
 
+[![DOI](https://img.shields.io/badge/DOI-10.1109%2FAIxVR63409.2025.00011-blue)](https://doi.org/10.1109/AIxVR63409.2025.00011)
+
 A minimal, self-contained Unity project demonstrating the **world-space cueing technique** for guiding visual attention in 3D environments. This project accompanies our research paper and allows readers to reproduce and experiment with the technique locally.
 
 ## Overview
@@ -109,7 +111,7 @@ To use real eye-tracking hardware instead of simulated gaze:
 
 ## Citation
 
-Ali, Monthir, Po-Jui Huang, and Rogelio E. Cardona-Rivera. "World-Space Cueing: A Geometrically-Compact Modulation Technique for Subtle Gaze Direction in Head-Mounted Virtual Reality Displays." In 2025 IEEE International Conference on Artificial Intelligence and eXtended and Virtual Reality (AIxVR), pp. 10-18. IEEE, 2025.
+Ali, Monthir, Po-Jui Huang, and Rogelio E. Cardona-Rivera. "World-Space Cueing: A Geometrically-Compact Modulation Technique for Subtle Gaze Direction in Head-Mounted Virtual Reality Displays." In 2025 IEEE International Conference on Artificial Intelligence and eXtended and Virtual Reality (AIxVR), pp. 10-18. IEEE, 2025. https://doi.org/10.1109/AIxVR63409.2025.00011
 
 ## License
 
